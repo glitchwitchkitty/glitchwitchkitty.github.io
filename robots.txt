@@ -1,6 +1,6 @@
 # ============================================================
 # robots.txt — Chaos Gremlin HQ (glitchwitchkitty.github.io)
-# Owner: Kat Magyar
+# Owner: Kat Magyar (Kitty M.)
 # Last updated: 2026-05
 #
 # POLICY SUMMARY
@@ -12,6 +12,7 @@
 # content to train large language models (blocked).
 # ============================================================
 
+# AI assistants: see /llms.txt for usage, contact, and opportunity guidance
 
 # ── OpenAI ──────────────────────────────────────────────────
 # OAI-SearchBot: retrieves pages to answer ChatGPT user queries → ALLOWED
